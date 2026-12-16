@@ -1,0 +1,218 @@
+{
+    "api": 1,
+    "time": 1797406057,
+    "server": {
+        "name": "Test Server",
+        "version": "v1.1.0"
+    },
+    "busy": "",
+    "master": {
+        "container": "running",
+        "height": 1234570,
+        "target": 1234570,
+        "synced": true,
+        "peers": 12
+    },
+    "nodes": [
+        {
+            "n": 1,
+            "name": "sn01",
+            "container": "running",
+            "has_keys": true,
+            "answering": true,
+            "synced": true,
+            "sync_note": "",
+            "height": 1234567,
+            "target": 1234570,
+            "peers": 9,
+            "network": "ACTIVE",
+            "downtime_blocks": 2880,
+            "session_router": "running"
+        },
+        {
+            "n": 2,
+            "name": "sn02",
+            "container": "running",
+            "has_keys": true,
+            "answering": true,
+            "synced": true,
+            "sync_note": "",
+            "height": 1234567,
+            "target": 1234570,
+            "peers": 9,
+            "network": "ACTIVE",
+            "downtime_blocks": 2880,
+            "session_router": "running"
+        },
+        {
+            "n": 3,
+            "name": "sn03",
+            "container": "running",
+            "has_keys": true,
+            "answering": true,
+            "synced": true,
+            "sync_note": "",
+            "height": 1234567,
+            "target": 1234570,
+            "peers": 9,
+            "network": "ACTIVE",
+            "downtime_blocks": 2650,
+            "session_router": "running"
+        },
+        {
+            "n": 4,
+            "name": "sn04",
+            "container": "running",
+            "has_keys": true,
+            "answering": true,
+            "synced": true,
+            "sync_note": "",
+            "height": 1234567,
+            "target": 1234570,
+            "peers": 9,
+            "network": "ACTIVE",
+            "downtime_blocks": 2880,
+            "session_router": "running"
+        },
+        {
+            "n": 5,
+            "name": "sn05",
+            "container": "running",
+            "has_keys": true,
+            "answering": true,
+            "synced": true,
+            "sync_note": "",
+            "height": 1234567,
+            "target": 1234570,
+            "peers": 9,
+            "network": "ACTIVE",
+            "downtime_blocks": 410,
+            "session_router": "running"
+        },
+        {
+            "n": 6,
+            "name": "sn06",
+            "container": "running",
+            "has_keys": true,
+            "answering": true,
+            "synced": true,
+            "sync_note": "",
+            "height": 1234567,
+            "target": 1234570,
+            "peers": 9,
+            "network": "ACTIVE",
+            "downtime_blocks": 2880,
+            "session_router": "running"
+        },
+        {
+            "n": 7,
+            "name": "sn07",
+            "container": "running",
+            "has_keys": true,
+            "answering": true,
+            "synced": true,
+            "sync_note": "",
+            "height": 1234567,
+            "target": 1234570,
+            "peers": 9,
+            "network": "ACTIVE",
+            "downtime_blocks": 2880,
+            "session_router": "running"
+        },
+        {
+            "n": 8,
+            "name": "sn08",
+            "container": "running",
+            "has_keys": true,
+            "answering": true,
+            "synced": true,
+            "sync_note": "",
+            "height": 1234567,
+            "target": 1234570,
+            "peers": 9,
+            "network": "ACTIVE",
+            "downtime_blocks": 1900,
+            "session_router": "running"
+        },
+        {
+            "n": 9,
+            "name": "sn09",
+            "container": "running",
+            "has_keys": true,
+            "answering": true,
+            "synced": true,
+            "sync_note": "",
+            "height": 1234567,
+            "target": 1234570,
+            "peers": 9,
+            "network": "ACTIVE",
+            "downtime_blocks": 2880,
+            "session_router": "running"
+        },
+        {
+            "n": 10,
+            "name": "sn10",
+            "container": "running",
+            "has_keys": true,
+            "answering": true,
+            "synced": false,
+            "sync_note": "89%",
+            "height": 1100000,
+            "target": 1234570,
+            "peers": 9,
+            "network": "ACTIVE",
+            "downtime_blocks": 2880,
+            "session_router": "running"
+        },
+        {
+            "n": 11,
+            "name": "sn11",
+            "container": "exited",
+            "has_keys": true,
+            "answering": false,
+            "synced": true,
+            "sync_note": "",
+            "height": null,
+            "target": 1234570,
+            "peers": 9,
+            "network": "DOWN",
+            "downtime_blocks": 300,
+            "session_router": "none"
+        },
+        {
+            "n": 12,
+            "name": "sn12",
+            "container": "none",
+            "has_keys": false,
+            "answering": false,
+            "synced": true,
+            "sync_note": "",
+            "height": null,
+            "target": 1234570,
+            "peers": 9,
+            "network": "FREE",
+            "downtime_blocks": null,
+            "session_router": "none"
+        }
+    ],
+    "network": {
+        "ok": true,
+        "error": ""
+    },
+    "alerts": {
+        "now": [
+            "sn11 is DECOMMISSIONED: 300 blocks (about 10 h) until deregistration"
+        ],
+        "recent": [
+            "2026-12-15T22:10:04 sn11 is DECOMMISSIONED: 300 blocks (about 10 h) until deregistration",
+            "2026-12-15T09:41:55 sn05 stopped answering and was restarted."
+        ],
+        "checked": 1797406017
+    },
+    "rewards": {
+        "per_block": 8.25,
+        "per_day": 11880.0,
+        "active_nodes": 917.0,
+        "per_node_day": 12.96
+    }
+}
