@@ -2,6 +2,13 @@
 
 A phone app that shows the status of your XEQM Node Panel servers: each server's 12 nodes, their allowed downtime, master, alerts and estimated rewards. It checks your servers in the background and sends a notification when a node goes down or stops, or a server can't be reached.
 
+<p align="center">
+  <img src="docs/screenshots/server-list.png" alt="Server list: one server OK, one with 2 problems, one unreachable" width="280">
+  &nbsp;&nbsp;
+  <img src="docs/screenshots/server-detail.png" alt="One server: alerts, the 12 node tiles, master and rewards" width="280">
+</p>
+<p align="center"><sub>Screenshots use sample data.</sub></p>
+
 The app can only **read**. It can't start or stop nodes, change settings, or see any keys.
 
 ## Pair a server
