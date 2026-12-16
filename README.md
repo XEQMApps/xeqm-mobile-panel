@@ -62,4 +62,4 @@ A release build (`./gradlew assembleRelease`) needs your own signing key. Keep i
 - **401:** wrong or revoked key.
 - **429:** too many wrong tries; wait a minute.
 
-The panel caches the summary for 10 seconds and the network data for 1 minute.
+The panel caches the summary for 10 seconds and the network data for 1 minute. 
